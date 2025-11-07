@@ -1,0 +1,563 @@
+ /* .ul{
+    list-style: none;
+}
+ul li{
+    margin-left: 150px;
+    display: inline;
+}
+nav{
+    border: rgb(0, 196, 255) 4px solid;
+   position: fixed;
+    background-color: rgb(0, 196, 255);
+    text-align: center;
+   box-sizing: border-box;
+   position: relative;
+}
+.img{
+   background-image: url('https://jooinn.com/images/nature-338.jpg');
+   background-repeat: no-repeat;
+   height: 680px;
+   background-size: cover;
+   display: flex;
+   justify-content: center;
+   position: relative;
+}
+.pg{
+   text-align: center;
+   color: white;
+   padding: 40px;
+   border-radius: 10px;
+   }
+.pg h3{
+   font-size: 16px;
+   margin-bottom: 20px;
+}
+.pg h1{
+   font-size: 48px;
+   margin-bottom: 20px;
+}
+.go button{
+   padding: 10px 20px;
+   border: 5px solid rgb(0, 196, 255);
+   background-color: transparent;
+   border-radius: 30px;
+   color: rgb(0, 196, 255) ;
+   cursor: pointer;
+   font-weight: bold;
+}
+.stats{
+   text-align: center;
+   
+}
+.stat box{
+   background: white;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 40px;
+   padding: 20px 40px;
+   margin: 0 auto;
+   max-width: 900px;
+   border-radius: 50px;
+}
+.stat p{
+   font-size: 14px;
+   color: white;
+}
+.stat h{
+   color: rgb(0, 196, 255);
+   font-size: 20px;
+}
+.explore{
+   padding: 10px 25px;
+   background-color: rgb(0, 196, 255);
+   color: white;
+   border-radius: 5px;
+   cursor: pointer;
+   border: none;
+} */
+/* .content {
+  padding: 50px 30px;
+  color: white;
+  display: inline-block;
+}
+
+.content h1 {
+  font-size: 28px;
+  font-weight: bold;
+color: #999;
+display: inline-block;
+}
+
+.content p {
+  color: #999;
+  margin-bottom: 20px;
+  
+} */
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      font-family: 'Arial', sans-serif;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background-color: #9eb7cc;
+      color: white;
+      z-index: 100px;
+    }
+
+    nav .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    nav .menu a {
+      margin-left: 30px;
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+    }
+    .img{
+   background-image: url('https://jooinn.com/images/nature-338.jpg');
+   background-repeat: no-repeat;
+   height: 680px;
+   background-size: cover;
+   display: flex;
+   justify-content: center;
+   position: relative;
+}
+.pg{
+   text-align: center;
+   color: white;
+   padding: 40px;
+   border-radius: 10px;
+   }
+.pg h3{
+   font-size: 16px;
+   margin-bottom: 20px;
+}
+.pg h1{
+   font-size: 48px;
+   margin-bottom: 20px;
+}
+.go button{
+   padding: 10px 20px;
+   border: 5px solid rgb(0, 196, 255);
+   background-color: transparent;
+   border-radius: 30px;
+   color: rgb(0, 196, 255) ;
+   cursor: pointer;
+    font-weight: bold;
+}
+/* .stats{
+   text-align: center;
+   
+}
+.stat box{
+   background: white;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 40px;
+   padding: 20px 40px;
+   margin: 0 auto;
+   max-width: 900px;
+   border-radius: 50px;
+}
+.stat p{
+   font-size: 14px;
+   color: white;
+}
+.stat h{
+   color: rgb(0, 196, 255);
+   font-size: 20px;
+}
+.explore{
+   padding: 10px 25px;
+   background-color: rgb(0, 196, 255);
+   color: white;
+   border-radius: 5px;
+   cursor: pointer;
+   border: none;
+} */ 
+/* 
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                  url('/mnt/data/53634425-5d31-453c-bf10-3850a3a7c2b0.png') center/cover no-repeat;
+      height: 90vh;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+      
+    }
+
+    .hero h2 {
+      font-size: 1.3rem;
+      font-weight: 400;
+      margin-top: 10px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      margin: 10px 0;
+      margin-top: 10px;
+    }
+
+    .hero .btn {
+      margin-top: 20px;
+      padding: 12px 30px;
+      border: 2px solid #00adb5;
+      border-radius: 30px;
+      background: transparent;
+      color: #00adb5;
+      font-weight: bold;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+
+    .hero .btn:hover {
+      background-color: #00adb5;
+      color: white;
+    }
+
+    .stats {
+      background: white;
+      margin: -60px auto 30px;
+      width: 80%;
+      max-width: 1100px;
+      border-radius: 60px;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding: 30px 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .stat-item {
+      text-align: center;
+    }
+
+    .stat-item i {
+      font-size: 2rem;
+      color: #00adb5;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .stat-item .label {
+      color: #888;
+    }
+
+    .stat-item .value {
+      font-size: 1.2rem;
+      font-weight: bold;
+      color: #00adb5;
+    }
+
+    .explore-btn {
+      padding: 12px 25px;
+      background-color: #00adb5;
+      color: white;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .pagination {
+      display: flex;
+      justify-content: center;
+      margin: 20px 0;
+    }
+
+    .pagination span {
+      margin: 0 15px;
+      font-size: 1.2rem;
+      color: #555;
+      border-bottom: 2px solid transparent;
+    }
+
+    .pagination span.active {
+      border-bottom: 2px solid #00adb5;
+    } */
+
+
+/* .card-container {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+  display: inline-block;
+}
+.country-card, .map-card {
+  background-color: #2a2a2a;
+  border-radius: 20px;
+  padding: 20px;
+  min-width: 300px;
+  max-width: 500px;
+  box-sizing: border-box;
+  flex: 1 1 45%;
+  
+  
+}
+
+.country-card img {
+  width: 50%;
+  border-radius: 20px;
+  height: 50%;
+  background-size: 60px;
+}
+
+.country-card h3 {
+  color: #444;
+  margin: 10px 0 5px;
+  display: inline-block;
+  display: inline-block;
+}
+
+.region {
+  font-weight: bold;
+  color: #999;
+  margin-bottom: 10px;
+  display: inline-block;
+  }
+
+.description {
+  color: #bbb;
+  display: inline-block;
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+  font-size: 14px;
+  color: #ccc;
+  display: inline-block;
+}
+
+.info i {
+  margin-right: 5px;
+  display: inline-block;
+}
+
+.directions {
+  color: #13c1c6;
+  text-decoration: none;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 15px;
+  
+}
+
+.explore-btn {
+  background-color: #13c1c6;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+  
+}
+.map-card {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.map-card iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  border-radius: 20px;
+} */
+body {
+  background-color: #1e1e1e;
+  font-family: Arial, sans-serif;
+  color: #ddd;
+  margin: 0;
+  padding: 20px;
+}
+
+.destination-section {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.destination-card {
+  display: flex;
+  background-color: #222e30;
+  border-radius: 20px;
+  overflow: hidden;
+  flex-wrap: wrap;
+}
+
+.card-left img {
+  width: 300px;
+  height: auto;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.card-right {
+  flex: 1;
+  padding: 20px;
+  min-width: 300px;
+  display: inline-block;
+}
+
+.card-map {
+  
+  width: 350px;
+  height: 100%;
+  position: sticky;
+  top: 20px;
+  height: 70vh;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+
+.card-map iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 250px;
+  border: none;
+  border-radius: 20px;
+}
+
+h3 {
+  color: #555;
+  margin-bottom: 5px;
+  display: inline-block;
+}
+
+.continent {
+  font-weight: bold;
+  color: #ccc;
+}
+
+.description {
+  margin: 10px 0;
+  color: #bbb;
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  border-top: 1px solid #444;
+  border-bottom: 1px solid #444;
+  padding: 10px 0;
+  margin: 10px 0;
+}
+
+.directions {
+  color: #13c1c6;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+  margin: 10px 0;
+}
+
+.explore-btn {
+  background-color: #13c1c6;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+
+.page-btn, .nav-btn {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: transparent;
+  color: #13c1c6;
+  border: 2px solid #13c1c6;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.page-btn.active {
+  background-color: #13c1c6;
+  color: white;
+}
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      font-family: Arial, sans-serif;
+      height: 100%;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0, 173, 181, 0.85), rgba(0, 173, 181, 0.85)),
+                  url('/mnt/data/d62a616d-5555-4b5c-81bc-d6982e704b6b.png') center/cover no-repeat;
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 800;
+    }
+
+    .hero p {
+      font-size: 1.25rem;
+      margin-top: 15px;
+      font-weight: 600;
+    }
+
+    .hero .btn {
+      margin-top: 30px;
+      padding: 15px 30px;
+      border: 2px solid white;
+      border-radius: 30px;
+      background: transparent;
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .hero .btn:hover {
+      background: white;
+      color: #00adb5;
+    }
+
+    .footer {
+      background-color: #00adb5;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 0.95rem;
+    }
+
+    .footer span {
+      font-weight: bold;
+    }
+
